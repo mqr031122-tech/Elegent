@@ -1,0 +1,29 @@
+{
+  "code": 200,
+  "message": "获取详情数据成功",
+  "data": {
+    "warehouseId": "W-01",
+    "name": "一号烟草库",
+    "currentEnvironment": {
+      "temperature": 24.5,
+      "humidity": 55.0,
+      "smokeConcentration": 0.02,
+      "co2Level": 400
+    },
+    "pestDetection": {
+      "status": "safe",
+      "description": "未发现异常病虫害",
+      "lastCheckTime": "2026-03-01 10:00:00"
+    },
+    "historyTrends": [
+      {"time": "08:00", "temperature": 22.1, "humidity": 50.0},
+      {"time": "09:00", "temperature": 23.5, "humidity": 52.0},
+      {"time": "10:00", "temperature": 24.5, "humidity": 55.0},
+      {"time": "11:00", "temperature": 24.8, "humidity": 56.1}
+    ],
+    "systemLogs": [
+      {"time": "10:15", "level": "INFO", "message": "例行病虫害AI扫描完成"},
+      {"time": "09:30", "level": "WARNING", "message": "湿度上升较快，已自动开启排风系统"}
+    ]
+  }
+}

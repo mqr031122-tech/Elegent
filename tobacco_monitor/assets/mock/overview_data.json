@@ -1,0 +1,20 @@
+{
+  "code": 200,
+  "message": "获取总览数据成功",
+  "data": [
+    {
+      "warehouseId": "W-01",
+      "name": "一号烟草库",
+      "temperature": 24.5,
+      "humidity": 55.0,
+      "isWarning": false
+    },
+    {
+      "warehouseId": "W-02",
+      "name": "二号烟草库",
+      "temperature": 32.1,
+      "humidity": 75.0,
+      "isWarning": true
+    }
+  ]
+}
